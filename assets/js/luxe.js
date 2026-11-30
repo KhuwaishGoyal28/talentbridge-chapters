@@ -1,4 +1,4 @@
-/* Hunt Global — luxe layer behaviour.
+/* Talentbridge — luxe layer behaviour.
    - Splits the hero's big statements into words that rise one by one each time a beat comes in.
    - Draws a hairline across the top of every chapter as it enters (once).
    - Replays the first beat after the opening curtain lifts, and removes the curtain afterwards.

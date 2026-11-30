@@ -1,4 +1,4 @@
-/* Hunt Global — redesigned portfolio company websites. One system (Hunt Global type + grid),
+/* Talentbridge — redesigned portfolio company websites. One system (Talentbridge type + grid),
    each company keeps its own colour: set by body[data-v]. */
 :root{--f:'Hanken Grotesk',system-ui,sans-serif;--m:'JetBrains Mono',Menlo,monospace;--ease:cubic-bezier(.2,.8,.2,1);--pad:clamp(20px,5vw,72px);--max:1360px}
 body[data-v="biltflow"]{--bg:#05081f;--bg2:#0a0f2e;--card:#0f1538;--ink:#fff;--body:#aab0cc;--mute:#7a81a6;--line:rgba(255,255,255,.12);--acc:#ff6a2b;--acc-ink:#05081f;--soft:#141b46}
@@ -318,13 +318,13 @@ main>section:not(.deep):nth-of-type(4n+3){background:radial-gradient(70% 70% at 
 main>section:not(.deep):nth-of-type(4n){background:linear-gradient(135deg,var(--soft),var(--bg2) 60%,var(--bg))}
 main>section.deep:nth-of-type(odd){background:radial-gradient(80% 70% at 85% 10%,color-mix(in srgb,var(--acc) 30%,var(--deep,#000)),var(--deep,#000) 65%)}
 
-/* ===================== Northstar — scroll journey ===================== */
-body[data-v="northstar"]{--bg:#070a10;--bg2:#0b1018;--card:rgba(9,13,20,.86);--ink:#fff;--body:#d3dbe8;--mute:#9aa8bd;--line:rgba(255,255,255,.16);--acc:#9fd0ff;--acc-ink:#06101c;--soft:rgba(159,208,255,.12);--deep:#070a10}
+/* ===================== Skyforge — scroll journey ===================== */
+body[data-v="skyforge"]{--bg:#070a10;--bg2:#0b1018;--card:rgba(9,13,20,.86);--ink:#fff;--body:#d3dbe8;--mute:#9aa8bd;--line:rgba(255,255,255,.16);--acc:#9fd0ff;--acc-ink:#06101c;--soft:rgba(159,208,255,.12);--deep:#070a10}
 #nsCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
-body[data-v="northstar"] main{position:relative;z-index:1}
-body[data-v="northstar"] main>section{background:transparent!important}
-body[data-v="northstar"] .vfoot{position:relative;z-index:1;background:#070a10}
-html.ns-nogl body[data-v="northstar"]{background:radial-gradient(80% 60% at 70% 30%,#16263d,#070a10 70%)}
+body[data-v="skyforge"] main{position:relative;z-index:1}
+body[data-v="skyforge"] main>section{background:transparent!important}
+body[data-v="skyforge"] .vfoot{position:relative;z-index:1;background:#070a10}
+html.ns-nogl body[data-v="skyforge"]{background:radial-gradient(80% 60% at 70% 30%,#16263d,#070a10 70%)}
 .nslogo{display:flex;align-items:center;gap:10px;font:700 22px/1 var(--f);letter-spacing:-.03em;color:#fff}
 .nslogo i{width:18px;height:18px;background:#fff;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
 .ns-ch{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:110px var(--pad) 60px}
@@ -352,8 +352,8 @@ html.ns-nogl body[data-v="northstar"]{background:radial-gradient(80% 60% at 70% 
 .ns-steps li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.3);font:600 12px/1 var(--m);color:#fff;transition:background .4s,color .4s,border-color .4s}
 .ns-steps li.on{background:rgba(159,208,255,.14);color:#fff}
 .ns-steps li.on::before{background:var(--acc);color:#06101c;border-color:var(--acc)}
-body[data-v="northstar"] .vh{background:rgba(7,10,16,.78)}
-body[data-v="northstar"] .btn.ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+body[data-v="skyforge"] .vh{background:rgba(7,10,16,.78)}
+body[data-v="skyforge"] .btn.ghost{color:#fff;border-color:rgba(255,255,255,.4)}
 @media (max-width:760px){
   .ns-ch,.ns-ch.r{align-items:flex-end;justify-content:center;padding:52vh 16px 28px}
   .ns-ch.hero{padding-top:44vh}
@@ -366,7 +366,7 @@ body[data-v="northstar"] .btn.ghost{color:#fff;border-color:rgba(255,255,255,.4)
 /* motion.js wraps words in span.w — keep the layout wrapper's padding off them */
 span.w{max-width:none;margin:0 0 -.08em;padding:0 0 .08em}
 
-/* Northstar stage: real film and photographs only */
+/* Skyforge stage: real film and photographs only */
 #nsStage{position:fixed;inset:0;z-index:0;background:#070a10;overflow:hidden}
 .ns-l{position:absolute;inset:0;opacity:0;transition:opacity 1.2s cubic-bezier(.2,.8,.2,1)}
 .ns-l.on{opacity:1}

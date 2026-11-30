@@ -98,10 +98,10 @@ html[data-tone="dark"] body[data-env] .bgstage::before{opacity:.12}
 /* Tribe: warm paper, royal blue */
 .bg-e-tribe,.bg-e-tribe-b{--blob:#c9c9f5;background:radial-gradient(50% 50% at 90% 10%,#e7e4f3 0,transparent 70%),#f4f2ee}
 .bg-e-tribe-b{background:radial-gradient(50% 50% at 8% 90%,#e3e2f6 0,transparent 70%),#efece6}
-/* Northstar: no public site reachable — steel and night */
-.bg-e-northstar,.bg-e-northstar-b{--blob:#475569;background:radial-gradient(70% 70% at 80% 20%,#27313f 0,transparent 65%),linear-gradient(180deg,#12161d,#07090c)}
-.bg-e-northstar-b{background:radial-gradient(70% 70% at 15% 80%,#232c38 0,transparent 65%),#090b0f}
-.bg-e-biltflow::after,.bg-e-biltflow-b::after,.bg-e-replaice::after,.bg-e-replaice-b::after,.bg-e-northstar::after,.bg-e-northstar-b::after{opacity:.3}
+/* Skyforge: no public site reachable — steel and night */
+.bg-e-skyforge,.bg-e-skyforge-b{--blob:#475569;background:radial-gradient(70% 70% at 80% 20%,#27313f 0,transparent 65%),linear-gradient(180deg,#12161d,#07090c)}
+.bg-e-skyforge-b{background:radial-gradient(70% 70% at 15% 80%,#232c38 0,transparent 65%),#090b0f}
+.bg-e-biltflow::after,.bg-e-biltflow-b::after,.bg-e-replaice::after,.bg-e-replaice-b::after,.bg-e-skyforge::after,.bg-e-skyforge-b::after{opacity:.3}
 
 .env.dark{--ink:#fff;--body:#c9cee0;--mute:#9aa3c0;--line:rgba(255,255,255,.16);color:var(--body)}
 .env.dark .plain,.env.dark .plain>div{border-color:rgba(255,255,255,.18)}
@@ -113,7 +113,7 @@ html[data-tone="dark"] body[data-env] .bgstage::before{opacity:.12}
 .env.dark .row .r-cat{color:#9aa3c0}.env.dark .row p{color:#c9cee0}
 html.staged .env.dark .rows,html.staged .env.dark .row a,html.staged .env.dark .next,html.staged .env.dark .pmeta{border-color:rgba(255,255,255,.16)}
 .env.dark .row .r-go{color:#fff}
-.env-biltflow{--acc:#ff6a2b}.env-replaice{--acc:#4f8bff}.env-huntjobs{--acc:#3b3bff}.env-tribe{--acc:#14149a}.env-northstar{--acc:#9fb4d0}
+.env-biltflow{--acc:#ff6a2b}.env-replaice{--acc:#4f8bff}.env-huntjobs{--acc:#3b3bff}.env-tribe{--acc:#14149a}.env-skyforge{--acc:#9fb4d0}
 .env-biltflow h1,.env-biltflow h2,.env-biltflow h3{font-family:'Archivo',var(--f);font-weight:500;letter-spacing:-.03em}
 .env-tribe h1,.env-tribe h2,.env-tribe h3{font-family:'Poppins',var(--f);font-weight:500;letter-spacing:-.03em}
 .env .st .l.ac{color:var(--acc)}

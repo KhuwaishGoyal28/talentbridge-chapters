@@ -1,4 +1,4 @@
-/* Sample 15 — the journey (in the spirit of blueyard.com / huntglobal-journey):
+/* Sample 15 — the journey (in the spirit of blueyard.com / talentbridge-journey):
    ONE real NASA Earth travels down the home page. Every chapter has a .dock placeholder (in a column that holds
    no text); the traveller rests in the dock nearest the middle of the screen, then glides — shrinking slightly —
    to the next one, turning to the city that chapter is about. A caption names the place.

@@ -1,11 +1,11 @@
-# Hunt Global — redesign concept
+# Talentbridge — redesign concept
 
-A static redesign of [huntglobal.co](https://www.huntglobal.co) as a scroll journey: each chapter has its own
+A static redesign of [talentbridge.co](https://www.talentbridge.co) as a scroll journey: each chapter has its own
 background, one real NASA Earth travels down the home page to the city each chapter is about, and every
 portfolio company is explained in plain words. Redesigned websites for Biltflow, Replaice, HuntJobs and Tribe
 live under `/ventures/`.
 
-All copy comes from the live Hunt Global and portfolio company websites. Imagery is the companies' own
+All copy comes from the live Talentbridge and portfolio company websites. Imagery is the companies' own
 photography, product screens and films, plus NASA Blue Marble textures for the Earth.
 
 ## Build

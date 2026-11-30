@@ -1,4 +1,4 @@
-/* Hunt Global — luxe finish for the company sites (loaded after luxe.css).
+/* Talentbridge — luxe finish for the company sites (loaded after luxe.css).
    Same serif display type, hairlines, curtain and reveals as the group site, but every accent uses the
    company's own brand colour (--acc), so Biltflow stays orange, Replaice blue, Tribe indigo. */
 .h1{font-size:clamp(48px,7.2vw,124px);line-height:.96!important}
